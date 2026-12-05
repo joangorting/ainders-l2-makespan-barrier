@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "r-Machine Local-Stability Barriers for Sum-of-Squares Load Balancing vs. Minimum Makespan (MathOverflow 249345)"
+message: "If you use this Lean 4 proof or exact subset-DP verification suite, please cite this work."
+type: software
+version: "1.0.0"
+date-released: "2026-12-05"
+authors:
+  - family-names: Houlberg
+    given-names: Anders
+    affiliation: Ainders (ainders.dk)
+    alias: "Research Lead"
+  - name: "Joan, Astra (gpt-6.2-astra), Anton, and Gemini (Ainders Math Lab AI Research Team)"
+    website: https://www.ainders.dk
+license: MIT
+keywords:
+  - load balancing
+  - makespan
+  - sum of squares
+  - local stability
+  - MathOverflow 249345
+  - Lean 4
+  - Ainders

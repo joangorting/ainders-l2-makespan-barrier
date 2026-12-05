@@ -1,0 +1,8 @@
+'LocalScheduling.globalLower' depends on axioms: [propext, Quot.sound]
+'LocalScheduling.heavyRange' depends on axioms: [propext, Quot.sound]
+'LocalScheduling.arbitrarilyClose' depends on axioms: [propext, Quot.sound]
+'LocalScheduling.tangent' depends on axioms: [propext, Quot.sound]
+'LocalScheduling.uniform' depends on axioms: [propext, Quot.sound]
+'LocalScheduling.familyStable' depends on axioms: [propext, Quot.sound]
+'LocalScheduling.capacityObstruction' depends on axioms: [propext, Quot.sound]
+'LocalScheduling.ratioIdentities' depends on axioms: [propext, Quot.sound]

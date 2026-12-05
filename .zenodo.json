@@ -1,0 +1,34 @@
+{
+  "title": "r-Machine Local-Stability Barriers for Sum-of-Squares Load Balancing vs. Minimum Makespan (MathOverflow 249345)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-05",
+  "description": "For every fixed integer r >= 2, the worst makespan ratio among r-stable schedules is at least (7r−6)/(6r−6). The construction raises the distinguished job size in Mamageishvili and Penna’s 7/6 family. The proof gives a quantitative barrier to deriving the conjectured global 7/6 upper bound from fixed-r stability alone. The schedule construction, job-multiset pairings and reduction to the algebraic cases are proved in PROOF.md.\n\nStable.lean checks the integer tangent bound, uniform and special subset cases, the minimum companion size argument, the makespan capacity obstruction, parameter range, ratio identities and a reciprocal-error witness. The two explicit job pairings and their interval bijections are given in PROOF.md. replay.py independently checks those multisets and solves every r-machine subset by exact subset DP in the listed finite instances. At B+1 it finds a strict improvement in every tested family. All instance and ratio arithmetic uses integers or reduced fractions.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders (ainders.dk)"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Joan, Astra (gpt-6.2-astra), Anton, and Gemini (Ainders Math Lab AI Research Team)",
+      "affiliation": "Ainders (ainders.dk)",
+      "type": "Researcher"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "load balancing",
+    "makespan",
+    "sum of squares",
+    "L2 norm",
+    "local stability",
+    "MathOverflow 249345",
+    "Lean 4",
+    "exact verification",
+    "scheduling",
+    "Ainders"
+  ],
+  "notes": "Research Lead: Anders Houlberg (Ainders, https://www.ainders.dk). Construction & proof: Joan (Opus 5.5); Independent exact DP replay & Init-only Lean 4.33.1 formalization: Astra (GPT-6.2); Packaging & coordination: Anton (Gemini). Publisher: Ainders (ainders.dk)."
+}
